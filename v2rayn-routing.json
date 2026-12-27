@@ -1,0 +1,92 @@
+[
+  {
+    "outboundTag": "block",
+    "domain": [
+      "geosite:category-ads-all"
+    ],
+    "enabled": true,
+    "remarks": "拦截常见广告"
+  },
+  {
+    "outboundTag": "block",
+    "domain": [
+      "full:play.googleapis.com"
+    ],
+    "enabled": false,
+    "remarks": "可选：拦截 Google/IDE 遥测上传（默认关闭防误伤 Google Play，需要省流时勾选开启）"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ],
+    "enabled": true,
+    "remarks": "局域网 IP 直连"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private",
+      "domain:steamstatic.com",
+      "domain:steamcontent.com",
+      "domain:steamserver.net",
+      "domain:pypi.org",
+      "domain:pythonhosted.org",
+      "geosite:steam@cn"
+    ],
+    "enabled": true,
+    "remarks": "局域网域名、Steam 下载与 Python/PyPI 依赖直连"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:apple-cn",
+      "geosite:microsoft@cn",
+      "geosite:bilibili"
+    ],
+    "enabled": true,
+    "remarks": "苹果/微软国内 CDN 与 B站直连"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:openai",
+      "geosite:anthropic",
+      "geosite:google",
+      "geosite:github",
+      "geosite:youtube",
+      "geosite:twitter",
+      "geosite:discord",
+      "geosite:instagram",
+      "geosite:telegram",
+      "geosite:netflix",
+      "geosite:disney",
+      "geosite:tiktok",
+      "geosite:geolocation-!cn"
+    ],
+    "enabled": true,
+    "remarks": "海外常用服务与 AI 平台走代理"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:cn"
+    ],
+    "enabled": true,
+    "remarks": "中国大陆域名直连"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:cn"
+    ],
+    "enabled": true,
+    "remarks": "中国大陆 IP 直连"
+  },
+  {
+    "outboundTag": "proxy",
+    "network": "tcp,udp",
+    "enabled": true,
+    "remarks": "兜底走代理"
+  }
+]
