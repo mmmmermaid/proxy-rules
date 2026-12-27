@@ -1,31 +1,43 @@
 [
   {
-    "outboundTag": "block",
-    "domain": [
+    "Id": "6000000000000000001",
+    "Port": "443",
+    "Network": "udp",
+    "OutboundTag": "block",
+    "Enabled": true,
+    "Remarks": "阻断udp443"
+  },
+  {
+    "Id": "6000000000000000002",
+    "OutboundTag": "block",
+    "Domain": [
       "geosite:category-ads-all"
     ],
-    "enabled": true,
-    "remarks": "拦截常见广告"
+    "Enabled": true,
+    "Remarks": "拦截常见广告"
   },
   {
-    "outboundTag": "block",
-    "domain": [
+    "Id": "6000000000000000003",
+    "OutboundTag": "block",
+    "Domain": [
       "full:play.googleapis.com"
     ],
-    "enabled": false,
-    "remarks": "可选：拦截 Google/IDE 遥测上传（默认关闭防误伤 Google Play，需要省流时勾选开启）"
+    "Enabled": false,
+    "Remarks": "可选：拦截 Google/IDE 遥测上传（默认关闭防误伤 Google Play，需要省流时勾选开启）"
   },
   {
-    "outboundTag": "direct",
-    "ip": [
+    "Id": "6000000000000000004",
+    "OutboundTag": "direct",
+    "Ip": [
       "geoip:private"
     ],
-    "enabled": true,
-    "remarks": "局域网 IP 直连"
+    "Enabled": true,
+    "Remarks": "绕过局域网IP"
   },
   {
-    "outboundTag": "direct",
-    "domain": [
+    "Id": "6000000000000000005",
+    "OutboundTag": "direct",
+    "Domain": [
       "geosite:private",
       "domain:steamstatic.com",
       "domain:steamcontent.com",
@@ -34,22 +46,80 @@
       "domain:pythonhosted.org",
       "geosite:steam@cn"
     ],
-    "enabled": true,
-    "remarks": "局域网域名、Steam 下载与 Python/PyPI 依赖直连"
+    "Enabled": true,
+    "Remarks": "局域网域名、Steam 下载与 Python/PyPI 依赖直连"
   },
   {
-    "outboundTag": "direct",
-    "domain": [
+    "Id": "6000000000000000006",
+    "OutboundTag": "direct",
+    "Ip": [
+      "223.5.5.5",
+      "223.6.6.6",
+      "2400:3200::1",
+      "2400:3200:baba::1",
+      "119.29.29.29",
+      "1.12.12.12",
+      "120.53.53.53",
+      "2402:4e00::",
+      "2402:4e00:1::",
+      "180.76.76.76",
+      "2400:da00::6666",
+      "114.114.114.114",
+      "114.114.115.115",
+      "114.114.114.119",
+      "114.114.115.119",
+      "114.114.114.110",
+      "114.114.115.110",
+      "180.184.1.1",
+      "180.184.2.2",
+      "101.226.4.6",
+      "218.30.118.6",
+      "123.125.81.6",
+      "140.207.198.6",
+      "1.2.4.8",
+      "210.2.4.8",
+      "52.80.66.66",
+      "117.50.22.22",
+      "2400:7fc0:849e:200::4",
+      "2404:c2c0:85d8:901::4",
+      "117.50.10.10",
+      "52.80.52.52",
+      "2400:7fc0:849e:200::8",
+      "2404:c2c0:85d8:901::8",
+      "117.50.60.30",
+      "52.80.60.30"
+    ],
+    "Enabled": true,
+    "Remarks": "绕过中国公共DNSIP"
+  },
+  {
+    "Id": "6000000000000000007",
+    "OutboundTag": "direct",
+    "Domain": [
+      "domain:alidns.com",
+      "domain:doh.pub",
+      "domain:dot.pub",
+      "domain:360.cn",
+      "domain:onedns.net"
+    ],
+    "Enabled": true,
+    "Remarks": "绕过中国公共DNS域名"
+  },
+  {
+    "Id": "6000000000000000008",
+    "OutboundTag": "direct",
+    "Domain": [
       "geosite:apple-cn",
       "geosite:microsoft@cn",
       "geosite:bilibili"
     ],
-    "enabled": true,
-    "remarks": "苹果/微软国内 CDN 与 B站直连"
+    "Enabled": true,
+    "Remarks": "苹果/微软国内 CDN 与 B站直连"
   },
   {
-    "outboundTag": "proxy",
-    "domain": [
+    "Id": "6000000000000000009",
+    "OutboundTag": "proxy",
+    "Domain": [
       "geosite:openai",
       "geosite:anthropic",
       "geosite:google",
@@ -64,29 +134,32 @@
       "geosite:tiktok",
       "geosite:geolocation-!cn"
     ],
-    "enabled": true,
-    "remarks": "海外常用服务与 AI 平台走代理"
+    "Enabled": true,
+    "Remarks": "海外常用服务与 AI 平台走代理"
   },
   {
-    "outboundTag": "direct",
-    "domain": [
+    "Id": "6000000000000000010",
+    "OutboundTag": "direct",
+    "Domain": [
       "geosite:cn"
     ],
-    "enabled": true,
-    "remarks": "中国大陆域名直连"
+    "Enabled": true,
+    "Remarks": "绕过中国大陆域名"
   },
   {
-    "outboundTag": "direct",
-    "ip": [
+    "Id": "6000000000000000011",
+    "OutboundTag": "direct",
+    "Ip": [
       "geoip:cn"
     ],
-    "enabled": true,
-    "remarks": "中国大陆 IP 直连"
+    "Enabled": true,
+    "Remarks": "绕过中国大陆IP"
   },
   {
-    "outboundTag": "proxy",
-    "network": "tcp,udp",
-    "enabled": true,
-    "remarks": "兜底走代理"
+    "Id": "6000000000000000012",
+    "OutboundTag": "proxy",
+    "Network": "tcp,udp",
+    "Enabled": true,
+    "Remarks": "兜底走代理"
   }
 ]
