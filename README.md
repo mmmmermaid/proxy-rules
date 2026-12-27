@@ -43,3 +43,20 @@ https://raw.githubusercontent.com/mmmmermaid/proxy-rules/main/flclash-override.j
 - 将 `🎬 YouTube`、`🐦 X (Twitter)`、`📞 Discord`、`📸 Instagram`、`📺 Netflix`、`📺 Disney`、`🎵 Tiktok`、`📲 Telegram`、`📺 International-Media`、`Final` 的默认首选切到 `⚡ 0.1x 省流自动`。
 - 前置分流高耗流更新/遥测/镜像域名到 `⚡ 0.1x 省流自动`：`play.googleapis.com`、`storage.googleapis.com`、`clients2.googleusercontent.com`、`edgedl.me.gvt1.com`、`persistent.oaistatic.com`、`releases.ubuntu.com`。
 - 前置直连：`steamstatic.com`、`steamcontent.com`、`pypi.org`、`pythonhosted.org`。
+
+---
+
+## 三、Windows / Linux / macOS（v2rayN）
+
+规则集地址：
+
+```text
+https://raw.githubusercontent.com/mmmmermaid/proxy-rules/main/v2rayn-routing.json
+```
+
+**导入步骤：**
+1. 打开 v2rayN → **设置 → 路由设置** → **添加**（新建一条路由方案，例如「省流分流」）。
+2. 点击 **导入规则** → 选择 **从剪贴板导入规则** 或 **导入规则 URL**，填入上方链接（或复制文件内容）。
+3. 保存后，将该路由设为 **活动路由**。
+
+> **说明**：v2rayN 的标准路由出站标签只有 `proxy` / `direct` / `block`，不像 Clash / Shadowrocket 那样支持按正则同时把 `0.1x` 与 `1.0x` 拆分成多组自动分流。本规则已做好广告拦截、Steam / PyPI / 苹果 / 微软国内 CDN / B站 / 大陆直连（含可按需开启的 `play.googleapis.com` 遥测拦截）；在 v2rayN 中看视频或下载大文件时，手动选一个 `0.1x` 或自建节点即可。
