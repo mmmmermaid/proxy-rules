@@ -40,6 +40,7 @@ https://raw.githubusercontent.com/mmmmermaid/proxy-rules/main/flclash-override.j
 
 **脚本效果：**
 - 自动识别所有名称包含 `0.1x` 的节点并生成 `⚡ 0.1x 省流自动`（`url-test` 自动测速）。
+- 自动筛选真实日本节点（排除香港及提示节点）生成 `🇯🇵 日本自动`（`url-test` 自动测速），并将 `🤖 AI Platform`、`🌐 Google`、`🔰 节点选择` 默认首选切到它，避免 AI / Google 误切香港节点。
 - 将 `🎬 YouTube`、`🐦 X (Twitter)`、`📞 Discord`、`📸 Instagram`、`📺 Netflix`、`📺 Disney`、`🎵 Tiktok`、`📲 Telegram`、`📺 International-Media`、`Final` 的默认首选切到 `⚡ 0.1x 省流自动`。
 - 前置分流高耗流更新/遥测/镜像域名到 `⚡ 0.1x 省流自动`：`play.googleapis.com`、`storage.googleapis.com`、`clients2.googleusercontent.com`、`edgedl.me.gvt1.com`、`persistent.oaistatic.com`、`releases.ubuntu.com`。
 - 前置直连：`steamstatic.com`、`steamcontent.com`、`pypi.org`、`pythonhosted.org`。
