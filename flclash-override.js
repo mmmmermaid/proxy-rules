@@ -15,10 +15,12 @@ function main(config, profileName) {
   const LOW_RATE_GROUP_NAME = "⚡ 0.1x 省流自动";
   const JP_AUTO_GROUP_NAME = "🇯🇵 日本自动";
 
-  // 1. 查找所有名称包含 0.1x 的节点
+  // 1. 查找所有名称包含 0.1x 的节点（排除 BitTorrent 专用节点）
   const lowRateNames = proxies
     .map(function (p) { return p && p.name; })
-    .filter(function (name) { return typeof name === "string" && /0\.1x/i.test(name); });
+    .filter(function (name) {
+      return typeof name === "string" && /0\.1x/i.test(name) && !/BitTorrent/i.test(name);
+    });
 
   const hasLowRate = lowRateNames.length > 0;
 
@@ -71,15 +73,13 @@ function main(config, profileName) {
   if (hasLowRate) {
     const lowRateTargetGroups = [
       "🎬 YouTube",
-      "🐦 X (Twitter)",
       "📞 Discord",
       "📸 Instagram",
       "📺 Netflix",
       "📺 Disney",
       "🎵 Tiktok",
       "📲 Telegram",
-      "📺 International-Media",
-      "Final"
+      "📺 International-Media"
     ];
 
     config["proxy-groups"].forEach(function (group) {
@@ -97,7 +97,9 @@ function main(config, profileName) {
     const jpTargetGroups = [
       "🤖 AI Platform",
       "🌐 Google",
-      "🔰 节点选择"
+      "🔰 节点选择",
+      "🐦 X (Twitter)",
+      "Final"
     ];
 
     config["proxy-groups"].forEach(function (group) {
