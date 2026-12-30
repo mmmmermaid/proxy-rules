@@ -20,10 +20,10 @@ https://raw.githubusercontent.com/mmmmermaid/proxy-rules/main/shadowrocket.conf
 3. 回到 **首页**，确认 **全局路由** 为 **「配置」**。
 4. 建议在 **设置 → 订阅** 中开启 **「打开时更新」**。
 
-**默认分流策略：**
-- **`低倍率省流`（自动测速匹配所有 `0.1x` 节点）**：YouTube、Netflix、Disney+、Max、TikTok、Spotify、Telegram、Twitter/X、Facebook、Discord、Instagram、遥测/静默更新域名（`play.googleapis.com`、`storage.googleapis.com`、`clients2.googleusercontent.com`、`edgedl.me.gvt1.com`、`persistent.oaistatic.com`）、`Global.list` 以及兜底 `FINAL`。
+**默认分流策略（`DIRECT > 本地自建节点(PROXY) > 0.1x`）：**
+- **`DIRECT`（直连，最高优先级）**：苹果服务、微软服务、哔哩哔哩、Steam 下载域名（`steamstatic.com`、`steamcontent.com`）以及国内流量。
+- **`优先自建省流`（`fallback`：优先首页选中的本地自建节点 `PROXY`，不可用自动故障转移到 `USA 0.1x`）**：YouTube、Netflix、Disney+、Max、TikTok、Spotify、Telegram、Twitter/X、Facebook、Discord、Instagram、PayPal、Amazon、游戏平台（含 `itch.io`）、Google Photos / Drive、遥测/静默更新域名、`Global.list` 以及兜底 `FINAL`。
 - **`日本节点`（自动测速）**：`AI`、`谷歌服务`。
-- **`DIRECT`（直连）**：苹果服务、微软服务、哔哩哔哩、游戏平台、Steam 下载域名（`steamstatic.com`、`steamcontent.com`）以及国内流量。
 
 ---
 
