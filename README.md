@@ -22,8 +22,8 @@ https://raw.githubusercontent.com/mmmmermaid/proxy-rules/main/shadowrocket.conf
 
 **默认分流策略（兼顾速度、防风控与省流）：**
 - **`DIRECT`（直连）**：苹果服务、微软服务、哔哩哔哩、Steam 下载域名（`steamstatic.com`、`steamcontent.com`）以及国内流量。
-- **`日本节点`（高速专线，防风控）**：`AI`、`Twitter/X`、`游戏平台`（含 `itch.io`）、`PayPal`、`Amazon`、`Global.list`、兜底 `FINAL`。
-- **`低倍率省流`（`USA 0.1x` 专线，排除 `BitTorrent`）**：`YouTube`、`Netflix`、`Disney+`、`Max`、`TikTok`、`Spotify`、`Telegram`、`Facebook`、`Discord`、`Instagram` 以及静默更新/遥测域名。
+- **`日本节点`（高速专线，防风控）**：`AI`、`游戏平台`（含 `itch.io`）、`PayPal`、`Amazon`、`Global.list`、兜底 `FINAL`。
+- **`低倍率省流`（`USA 0.1x` 专线，排除 `BitTorrent`）**：`YouTube`、`Twitter/X`、`Netflix`、`Disney+`、`Max`、`TikTok`、`Spotify`、`Telegram`、`Facebook`、`Discord`、`Instagram` 以及静默更新/遥测域名。
 - **`优先自建省流`（`fallback`：优先首页本地自建节点 `PROXY`，失效自动切 `USA 0.1x`）**：`谷歌服务`、Google Photos / Drive 上传域名。
 
 ---
