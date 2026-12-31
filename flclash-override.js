@@ -5,7 +5,7 @@
  * 2. 若配置中存在名称含「自建」的节点，创建「🛡️ 优先自建省流」fallback 组（自建优先，失效自动切 0.1x）
  * 3. 自动筛选真实日本节点（排除香港及提示节点），创建「🇯🇵 日本自动」url-test 测速组，避免 AI/Google 误切香港
  * 4. 自动把高耗流策略组默认切到「🛡️ 优先自建省流」（无自建节点时为「⚡ 0.1x 省流自动」）
- * 5. 自动把「🤖 AI Platform」「🌐 Google」「🔰 节点选择」「🐦 X (Twitter)」「Final」默认切到「🇯🇵 日本自动」
+ * 5. 自动把「🤖 AI Platform」「🌐 Google」「🔰 节点选择」「Final」默认切到「🇯🇵 日本自动」
  * 6. 前置遥测/相册/网盘/静态资源/更新域名分流，Steam/PyPI 依赖包走 DIRECT 直连
  */
 function main(config, profileName) {
@@ -98,6 +98,7 @@ function main(config, profileName) {
   if (hasLowRate) {
     const lowRateTargetGroups = [
       "🎬 YouTube",
+      "🐦 X (Twitter)",
       "📞 Discord",
       "📸 Instagram",
       "📺 Netflix",
@@ -123,7 +124,6 @@ function main(config, profileName) {
       "🤖 AI Platform",
       "🌐 Google",
       "🔰 节点选择",
-      "🐦 X (Twitter)",
       "Final"
     ];
 
