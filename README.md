@@ -20,10 +20,11 @@ https://raw.githubusercontent.com/mmmmermaid/proxy-rules/main/shadowrocket.conf
 3. 回到 **首页**，确认 **全局路由** 为 **「配置」**。
 4. 建议在 **设置 → 订阅** 中开启 **「打开时更新」**。
 
-**默认分流策略（`DIRECT > 本地自建节点(PROXY) > 0.1x`）：**
-- **`DIRECT`（直连，最高优先级）**：苹果服务、微软服务、哔哩哔哩、Steam 下载域名（`steamstatic.com`、`steamcontent.com`）以及国内流量。
-- **`优先自建省流`（`fallback`：优先首页选中的本地自建节点 `PROXY`，不可用自动故障转移到 `USA 0.1x`）**：YouTube、Netflix、Disney+、Max、TikTok、Spotify、Telegram、Twitter/X、Facebook、Discord、Instagram、PayPal、Amazon、游戏平台（含 `itch.io`）、Google Photos / Drive、遥测/静默更新域名、`Global.list` 以及兜底 `FINAL`。
-- **`日本节点`（自动测速）**：`AI`、`谷歌服务`。
+**默认分流策略（兼顾速度、防风控与省流）：**
+- **`DIRECT`（直连）**：苹果服务、微软服务、哔哩哔哩、Steam 下载域名（`steamstatic.com`、`steamcontent.com`）以及国内流量。
+- **`日本节点`（高速专线，防风控）**：`AI`、`Twitter/X`、`游戏平台`（含 `itch.io`）、`PayPal`、`Amazon`、`Global.list`、兜底 `FINAL`。
+- **`低倍率省流`（`USA 0.1x` 专线，排除 `BitTorrent`）**：`YouTube`、`Netflix`、`Disney+`、`Max`、`TikTok`、`Spotify`、`Telegram`、`Facebook`、`Discord`、`Instagram` 以及静默更新/遥测域名。
+- **`优先自建省流`（`fallback`：优先首页本地自建节点 `PROXY`，失效自动切 `USA 0.1x`）**：`谷歌服务`、Google Photos / Drive 上传域名。
 
 ---
 
